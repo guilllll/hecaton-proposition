@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="2026-11-30T11:55">
+<meta name="build" content="2026-11-30T12:00">
 <script>try{var s=sessionStorage.getItem("hec-slide");if(s){sessionStorage.removeItem("hec-slide");if(!location.hash)history.replaceState(null,"",s);}}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hecaton · Proposition d'accompagnement</title>
@@ -471,7 +471,7 @@ a{color:inherit;text-decoration:none}
     <div class="col" style="height:100%;gap:18px">
       <div class="row fill" style="gap:40px;min-height:0">
         <div class="col" style="width:540px;gap:0;flex:none">
-          <div class="row" style="gap:8px" data-in><span class="tag dark">Pack 01</span><span class="tag">Phase 1 · 1 semaine</span></div>
+          <div class="row" style="gap:8px" data-in><span class="tag dark">Pack 01</span><span class="tag pink">Sprint</span><span class="tag">Phase 1 · 1 semaine</span></div>
           <h2 class="h2" style="margin-top:20px" data-in>Marque et site</h2>
           <p class="small" style="margin-top:14px;font-size:21px" data-in>Refonte du discours et de la présentation de Hecaton, pour qu'un acheteur qui ne connaît pas l'équipe comprenne l'offre et lui accorde sa confiance.</p>
           <div style="margin-top:20px" data-in><div class="price" data-p="p1"></div></div>
@@ -770,7 +770,7 @@ requestAnimationFrame(() => go(s0 >= 0 ? s0 : 0));
     var t = Date.now(); if (t - last < 8000) return; last = t;
     fetch(location.pathname, { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : null; }).then(function (txt) {
       if (!txt) return;
-      var m = txt.match(/<meta name="build" content="([^"]+)"/); if (!m || m[1] === cur) return;
+      var m = txt.match(/<meta name="build" content="2026-11-30T12:00"]+)"/); if (!m || m[1] === cur) return;
       try { if (sessionStorage.getItem('hec-build') === m[1]) return; sessionStorage.setItem('hec-build', m[1]); sessionStorage.setItem('hec-slide', location.hash); } catch (e) {}
       location.reload();
     }).catch(function () {});
