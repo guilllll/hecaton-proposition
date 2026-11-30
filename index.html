@@ -349,6 +349,17 @@ a{color:inherit;text-decoration:none}
 .fgift{display:flex;align-items:center;gap:8px;margin-top:10px;padding:7px 10px;border-radius:10px;background:oklch(97% .02 350);font-size:14px;color:var(--ink);line-height:1.25}
 .fgift svg{width:18px;height:18px;color:var(--pink-h);flex:none}
 
+
+/* v7.1 : respiration de la page Formules */
+#formulas .formula{padding:18px 20px}
+#formulas .formula .h3{margin-top:6px!important}
+#formulas .formula ul{margin-top:10px} #formulas .formula li{margin-top:3px}
+#formulas .formula .price{font-size:40px}
+#formulas .fgift{margin-top:8px;padding:6px 10px}
+[data-id="tarifs"] #total{font-size:54px;margin-top:6px!important}
+[data-id="tarifs"] #total-month{font-size:18px!important;margin-top:6px!important}
+[data-id="tarifs"] #total-note{font-size:15px!important;line-height:1.4}
+.recap .ln{padding:8px 0}
 </style>
 </head>
 <body>
@@ -435,7 +446,7 @@ a{color:inherit;text-decoration:none}
         <div class="panel fill" data-in>
           <div class="panel-h"><span class="lbl">Constats sur le site actuel</span><span class="lbl">Effet pour un visiteur</span></div>
           <ul class="list">
-            <li><span class="n">01</span><div class="t" style="font-weight:400">L'identité reprend les codes courants du secteur : fond sombre, accent violet, maquettes d'interface.</div><div class="y">Hecaton se confond avec les nombreuses offres similaires.</div></li>
+            <li><span class="n">01</span><div class="t" style="font-weight:400">L'identité reprend les codes du secteur (fond sombre, accent violet, maquettes d'interface) et donne au site l'apparence d'un site vibe codé.</div><div class="y">Hecaton se confond avec les SaaS lancés chaque semaine sur X et LinkedIn. Un acheteur hésite à connecter sa stack technique à une plateforme qui semble générée par IA, alors que l'équipe dispose d'une réelle expertise d'ingénierie en interne.</div></li>
             <li><span class="n">02</span><div class="t" style="font-weight:400">Les textes décrivent les fonctionnalités, sans dire pour qui est Hecaton ni pourquoi le choisir.</div><div class="y">Le visiteur doit faire lui-même la comparaison avec les autres solutions.</div></li>
             <li><span class="n">03</span><div class="t" style="font-weight:400">L'équipe, l'isolation des environnements et l'hébergement en France sont peu ou pas visibles.</div><div class="y">Les arguments de confiance les plus forts n'apparaissent pas au moment où ils comptent.</div></li>
             <li><span class="n">04</span><div class="t" style="font-weight:400">Les offres renvoient vers une liste d'attente, alors que des clients utilisent déjà le service.</div><div class="y">La traction existante n'est pas perçue.</div></li>
@@ -511,34 +522,22 @@ a{color:inherit;text-decoration:none}
         </div>
         <div class="panel fill" data-in>
           <div class="panel-h"><span class="lbl">Inclus</span><span class="lbl">Ce que cela apporte</span></div>
-          <ul class="list c"><li><span class="n">01</span><div><div class="t">Installation du suivi</div><div class="w">Pixel Meta, API Conversions, connexion à votre CRM.</div></div><div class="y">Chaque euro dépensé est rattaché à une inscription ou à un rendez-vous.</div></li><li><span class="n">02</span><div><div class="t">Formulaire de qualification</div><div class="w">Taille d'équipe, outils utilisés, besoin.</div></div><div class="y">Les rendez-vous sont réservés aux prospects pertinents.</div></li><li><span class="n">03</span><div><div class="t">Publicités qui convertissent</div><div class="w">Visuels et vidéos courtes aux couleurs de Hecaton.</div></div><div class="y">Plusieurs messages testés pour retenir les plus efficaces.</div></li><li><span class="n">04</span><div><div class="t">Structure des campagnes Meta</div><div class="w">Notoriété, reciblage, génération de leads.</div></div><div class="y">Un acheteur technique a besoin de plusieurs contacts avant de demander une démo.</div></li><li><span class="n">05</span><div><div class="t">Pilotage Meta Ads (mensuel)</div><div class="w">Optimisation du budget, indicateurs, point hebdomadaire.</div></div><div class="y">Décisions fondées sur des chiffres, arrêt possible à tout moment.</div></li></ul>
+          <ul class="list c"><li><span class="n">01</span><div><div class="t">Installation du suivi</div><div class="w">Pixel Meta, API Conversions, connexion à votre CRM.</div></div><div class="y">Chaque euro dépensé est rattaché à une inscription ou à un rendez-vous.</div></li><li><span class="n">02</span><div><div class="t">Formulaire de qualification</div><div class="w">Taille d'équipe, outils utilisés, besoin.</div></div><div class="y">Les rendez-vous sont réservés aux prospects pertinents.</div></li><li><span class="n">03</span><div><div class="t">Création des publicités</div><div class="w">Visuels et vidéos courtes aux couleurs de Hecaton.</div></div><div class="y">Plusieurs messages testés pour retenir les plus efficaces.</div></li><li><span class="n">04</span><div><div class="t">Structure des campagnes Meta</div><div class="w">Notoriété, reciblage, génération de leads.</div></div><div class="y">Un acheteur technique a besoin de plusieurs contacts avant de demander une démo.</div></li><li><span class="n">05</span><div><div class="t">Pilotage Meta Ads (mensuel)</div><div class="w">Optimisation du budget, indicateurs, point hebdomadaire.</div></div><div class="y">Décisions fondées sur des chiffres, arrêt possible à tout moment.</div></li></ul>
         </div>
       </div>
       <div class="optband" data-band="p3" data-in></div>
     </div>
   </section>
 
-  <!-- 7 · DÉTAIL DES PRIX -->
-  <section class="slide" data-id="detail" data-title="Détail des prestations et des prix">
-    <div class="col" style="height:100%;gap:0">
-      <div class="row" style="justify-content:space-between;align-items:flex-end;gap:60px" data-in>
-        <div style="flex:none"><div class="lbl">03 · Tarifs</div><h2 class="h2" style="margin-top:18px">Détail des prestations et des prix</h2></div>
-        <p class="small dim" style="max-width:640px;font-size:18px;text-align:right">Chaque ligne correspond à un livrable. Les options se cochent ici ou sur la page de chaque pack. Montants nets, TVA non applicable, art. 293 B du CGI.<br>Offre valable jusqu'au 30 décembre 2026.</p>
-      </div>
-      <div class="dgrid" id="detail" style="margin-top:24px" data-in></div>
-      <div class="dbar" id="dbar" data-in></div>
-    </div>
-  </section>
-
-  <!-- 8 · FORMULES -->
+  <!-- 7 · FORMULES -->
   <section class="slide" data-id="tarifs" data-title="Formules et tarifs">
     <div class="col" style="height:100%;gap:0">
       <div class="row" style="justify-content:space-between;align-items:flex-end;gap:60px" data-in>
         <div style="flex:none"><div class="lbl">03 · Tarifs</div><h2 class="h2" style="margin-top:18px">Formules et tarifs</h2></div>
         <p class="small dim" style="max-width:820px;font-size:18px;text-align:right">Chaque pack peut être pris seul. Pris ensemble, les packs bénéficient d'un tarif préférentiel. Les livrables restent la propriété de Hecaton. TVA non applicable, art. 293 B du CGI.<br>Offre valable jusqu'au 30 décembre 2026.</p>
       </div>
-      <div class="row" style="margin-top:20px;height:452px" data-in id="formulas"></div>
-      <div class="row" style="margin-top:auto;align-items:stretch;gap:16px;height:286px" data-in>
+      <div class="row" style="margin-top:18px;height:418px" data-in id="formulas"></div>
+      <div class="row" style="margin-top:auto;margin-bottom:16px;align-items:stretch;gap:16px;height:262px" data-in>
         <div class="panel fill" style="padding:6px 6px 10px"><div class="panel-h"><span class="lbl">Récapitulatif de la sélection</span><span class="lbl" id="recap-name"></span></div><div id="recap" class="recap"></div></div>
         <div class="card pad" style="width:470px;display:flex;flex-direction:column;padding:22px 26px">
           <div class="lbl">Total de la sélection</div>
@@ -600,7 +599,7 @@ const CFG = {
   packs: {
     p1: { n: '01', name: 'Marque et site', items: [['Copywriting et marketing de la landing', 450], ['Rebrand de la landing page', 400], ['Création d\'assets pour le site', 280], ['Identité visuelle et charte', 220]], gift: ['Refonte du logo, deux pistes (valeur 450 €)', 'offert'] },
     p2: { n: '02', name: 'Prise de parole', items: [['Templates : 8 posts, 10 carrousels', 250], ['Kit graphique par fondateur', 120], ['Photos de profil harmonisées', 80], ['Banque de 30 accroches', 150], ['SOP pour l\'équipe X (PDF)', 200]] },
-    p3: { n: '03', name: 'Acquisition Meta', items: [['Installation du suivi et connexion CRM', 100], ['Formulaire de qualification', 220], ['Publicités qui convertissent', 250], ['Structure des campagnes Meta', 150]] }
+    p3: { n: '03', name: 'Acquisition Meta', items: [['Installation du suivi et connexion CRM', 100], ['Formulaire de qualification', 220], ['Création des publicités', 250], ['Structure des campagnes Meta', 150]] }
   },
   formulas: [
     { id: 'f1', name: 'Pack 01 seul', packs: ['p1'], price: 1350, steps: [1], desc: 'Le site et la marque sont prêts ; la diffusion reste à organiser en interne.' },
@@ -616,9 +615,9 @@ const CFG = {
     { id: 'strat', pack: 'p2', l: 'Stratégie et angle des fondateurs', p: 250, t: 'once', u4: 'pour les 4 fondateurs', d: 'Un angle distinct et un calendrier de publication pour chacun : on sait quoi publier, sans redites.' },
     { id: 'li', pack: 'p2', l: 'Optimisation des profils LinkedIn', p: 160, t: 'once', d: 'Titre, bannière, À propos des 4 fondateurs : un lecteur intéressé par un post trouve un profil crédible.' },
     { id: 'ph', pack: 'p2', l: 'Lancement Product Hunt', p: 80, t: 'once', d: 'Visuels et stratégie de lancement pour toucher en une journée une audience de développeurs.' },
-    { id: 'test', pack: 'p3', l: 'Phase test des angles', p: 290, t: 'once', d: 'A/B test de 4 niches ou angles, environ 350 € de budget réglé à Meta (25 à 50 €/jour), leads visés de 7 à 15 €. Les premières ventes à moindre coût.' },
+    { id: 'test', pack: 'p3', l: 'Phase test des angles', p: 290, t: 'once', d: 'A/B test de 4 niches ou angles, environ 350 € de budget réglé à Meta (25 à 50 €/jour), leads visés de 7 à 15 €. Objectif : de premières ventes à coût maîtrisé.' },
     { id: 'cr', pack: 'p3', l: 'Nouvelles créations', p: 120, t: 'month', d: '4 publicités renouvelées chaque mois, pour éviter la lassitude de l\'audience qui fait monter le coût par lead.' },
-    { id: 'mail', pack: 'p3', l: 'Séquence email de relance', p: 190, t: 'once', d: '5 emails après inscription ou demande de démo : aucun prospect intéressé n\'est oublié.' },
+    { id: 'mail', pack: 'p3', l: 'Séquence email de relance', p: 190, t: 'once', d: '5 emails après inscription ou demande de démo : les prospects sans rendez-vous sont relancés.' },
     { id: 'dash', pack: 'p3', l: 'Tableau de bord d\'acquisition', p: 150, t: 'once', d: 'Coût par lead, par rendez-vous et par client sur un écran, prêt pour décider et pour un investisseur.' }
   ]
 };
@@ -657,14 +656,6 @@ $$('[data-band]').forEach(b => {
   b.innerHTML = `<div class="bh"><span class="ti">${PLUS}Options à ajouter</span><button class="pkt" data-pk="${k}"></button><span class="sel">Sélection en cours : <b data-live></b></span><button class="go" data-go="tarifs">Voir le total →</button></div>
     <div class="ogrid2" style="grid-template-columns:repeat(${os.length},1fr)">${os.map(o => oc(o)).join('')}</div>`;
 });
-$('#detail').innerHTML = PK.map(k => { const P = CFG.packs[k]; return `<div class="dcol" data-dcol="${k}">
-  <div class="dh"><span class="nm">Pack ${P.n} · ${P.name}</span><button class="pkt" data-pk="${k}"></button></div>
-  ${P.items.map(([l, v]) => `<div class="ln"><span>${l}</span><span class="v">${eur(v)}</span></div>`).join('')}
-  ${P.gift ? `<div class="ln free"><span>${P.gift[0]}</span><span class="v">${P.gift[1]}</span></div>` : ''}
-  ${k === 'p2' ? `<div class="ln" data-socle><span>Socle graphique, sans le pack 01</span><span class="v">${eur(CFG.assets)}</span></div>` : ''}
-  ${k === 'p3' ? `<div class="ln mo"><span>Pilotage mensuel, sans engagement</span><span class="v">${eur(CFG.p3m)} / mois</span></div>` : ''}
-  <div class="ln" style="border-bottom:0;font-weight:500"><span>Total du pack</span><span class="v" data-ptot="${k}"></span></div>
-  <div class="dsub">Options</div>${CFG.options.filter(o => o.pack === k).map(o => oc(o, true)).join('')}</div>`; }).join('');
 $('#formulas').innerHTML = CFG.formulas.map(f => `
   <div class="formula fill" data-f="${f.id}" role="button" tabindex="0">
     <div style="min-height:34px">${f.rec ? '<span class="tag dark">Recommandé</span>' : (f.was ? '<span class="tag">Tarif préférentiel</span>' : '')}</div>
@@ -686,12 +677,8 @@ function update() {
   $$('[data-o]').forEach(e => e.classList.toggle('on', !!S.o[e.dataset.o]));
   $$('[data-q]').forEach(e => e.textContent = S.o[e.dataset.q] || 0);
   $$('[data-pk]').forEach(e => { const on = !!S.pk[e.dataset.pk]; e.classList.toggle('on', on); e.textContent = on ? 'Pack ' + CFG.packs[e.dataset.pk].n + ' retenu ✓' : 'Ajouter le pack ' + CFG.packs[e.dataset.pk].n; });
-  $$('[data-dcol]').forEach(e => e.classList.toggle('off', !S.pk[e.dataset.dcol]));
-  $$('[data-socle]').forEach(e => e.style.display = S.pk.p1 ? 'none' : '');
-  PK.forEach(k => $(`[data-ptot="${k}"]`).innerHTML = eur(listPrice(k)) + (k === 'p3' ? ' + ' + eur(CFG.p3m) + ' / mois' : ''));
   const live = eur(c.once) + (c.month ? ' + ' + eur(c.month) + ' / mois' : '') + (c.free ? ' · 1er mois offert' : '');
   $$('[data-live]').forEach(e => e.innerHTML = live);
-  $('#dbar').innerHTML = `<span class="k">${selName(c)}</span>${c.disc ? `<s>${eur(c.sum)}</s>` : ''}<b>${eur(c.base)}</b>${c.opts ? `<span class="k">+ options</span><b>${eur(c.opts)}</b><span class="k">=</span><b>${eur(c.once)}</b>` : ''}${c.month ? `<span class="k">+ ${eur(c.month)} / mois${c.free ? ', 1er mois offert' : ''}</span>` : ''}<button class="go" data-go="tarifs">Voir les formules →</button>`;
   // récapitulatif
   const L = [];
   c.s.forEach(k => L.push(['Pack ' + CFG.packs[k].n + ' · ' + CFG.packs[k].name + (k === 'p2' && !S.pk.p1 ? ' (avec socle graphique)' : ''), eur(listPrice(k)), '']));
