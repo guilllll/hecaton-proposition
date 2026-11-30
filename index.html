@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="2026-11-30T12:00">
+<meta name="build" content="2026-11-30T13:00">
 <script>try{var s=sessionStorage.getItem("hec-slide");if(s){sessionStorage.removeItem("hec-slide");if(!location.hash)history.replaceState(null,"",s);}}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hecaton · Proposition d'accompagnement</title>
@@ -770,7 +770,7 @@ requestAnimationFrame(() => go(s0 >= 0 ? s0 : 0));
     var t = Date.now(); if (t - last < 8000) return; last = t;
     fetch(location.pathname, { cache: 'no-store' }).then(function (r) { return r.ok ? r.text() : null; }).then(function (txt) {
       if (!txt) return;
-      var m = txt.match(/<meta name="build" content="2026-11-30T12:00"]+)"/); if (!m || m[1] === cur) return;
+      var m = txt.match(/<meta name="build" content="([^"]+)"/); if (!m || m[1] === cur) return;
       try { if (sessionStorage.getItem('hec-build') === m[1]) return; sessionStorage.setItem('hec-build', m[1]); sessionStorage.setItem('hec-slide', location.hash); } catch (e) {}
       location.reload();
     }).catch(function () {});
